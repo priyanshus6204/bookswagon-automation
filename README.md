@@ -1,0 +1,1 @@
+Developed an automated testing workflow for a web‑based bookstore application utilizing Cucumber and Selenium, verifying signup page input values sourced from feature files and validating the reCAPTCHA response as pass or fail.
